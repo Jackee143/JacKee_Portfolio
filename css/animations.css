@@ -1,0 +1,146 @@
+/* ------------------- */
+/* Preloader Animations */
+/* ------------------- */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--color-black);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+    visibility: visible;
+    opacity: 1;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.preloader-text {
+    font-family: var(--font-premium);
+    font-size: 3rem;
+    color: var(--color-gold);
+    margin-bottom: 1.5rem;
+}
+
+/* Blinking cursor effect for typing */
+.preloader-text::after {
+    content: '|';
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    from, to { color: transparent; }
+    50% { color: var(--color-gold); }
+}
+
+.progress-bar {
+    width: 200px;
+    height: 3px;
+    background-color: #333;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    background-color: var(--color-gold);
+    animation: load 1.2s linear forwards;
+}
+
+@keyframes load {
+    to {
+        width: 100%;
+    }
+}
+
+/* ------------------- */
+/* Click & Hover Anims */
+/* ------------------- */
+.text-click-animation {
+    transition: transform 0.2s ease-in-out;
+}
+
+.text-click-animation.clicked {
+    transform: scale(1.1);
+}
+
+.profile-image {
+    transition: transform 0.3s ease-in-out;
+}
+
+.profile-image-container:hover .profile-image {
+    transform: scale(1.05) rotate(7deg);
+}
+
+.hi-bubble {
+    position: absolute;
+    bottom: 80%;
+    left: 80%;
+    background-color: var(--color-gold);
+    color: var(--color-black);
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.profile-image-container:hover .hi-bubble {
+    opacity: 1;
+    transform: translateY(0);
+    /* The animation makes it appear and disappear */
+    animation: show-and-hide 1.8s ease-in-out forwards;
+}
+
+@keyframes show-and-hide {
+    0% { opacity: 0; transform: translateY(10px); }
+    15% { opacity: 1; transform: translateY(0); }
+    85% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(10px); }
+}
+
+
+/* ------------------- */
+/* Dynamic Role Text   */
+/* ------------------- */
+.role-text {
+    position: relative;
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+.role-text.fade-out {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+.role-text.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ------------------- */
+/* Desktop Animations  */
+/* ------------------- */
+.desktop-icon {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    transform-style: preserve-3d;
+}
+
+.desktop-icon:hover {
+    transform: perspective(300px) rotateY(15deg) scale(1.05);
+}

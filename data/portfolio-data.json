@@ -1,0 +1,75 @@
+{
+  "what_im_doing": [
+    {
+      "title": "3D Generalist",
+      "images": [
+        "assets/images/placeholder.jpg",
+        "assets/images/placeholder.jpg"
+      ]
+    },
+    {
+      "title": "Video Editor",
+      "images": [
+        "assets/images/placeholder.jpg",
+        "assets/images/placeholder.jpg"
+      ]
+    },
+    {
+      "title": "Poster Designer",
+      "images": [
+        "assets/images/placeholder.jpg",
+        "assets/images/placeholder.jpg"
+      ]
+    },
+    {
+      "title": "Content Creator",
+      "images": [
+        "assets/images/placeholder.jpg",
+        "assets/images/placeholder.jpg"
+      ]
+    }
+  ],
+  "portfolio_gallery": [
+    {
+      "id": 1,
+      "title": "Project Example 1",
+      "category": "3D Visuals",
+      "thumbnail": "assets/images/placeholder.jpg",
+      "images": [
+        "assets/images/placeholder.jpg",
+        "assets/images/placeholder.jpg"
+      ],
+      "description": "This is a sample description for a portfolio project. It can contain details about the work, the tools used, and the client."
+    },
+    {
+      "id": 2,
+      "title": "Project Example 2",
+      "category": "Graphic Design",
+      "thumbnail": "assets/images/placeholder.jpg",
+      "images": [
+        "assets/images/placeholder.jpg"
+      ],
+      "description": "This is another sample description."
+    },
+    {
+      "id": 3,
+      "title": "Project Example 3",
+      "category": "Web Dev",
+      "thumbnail": "assets/images/placeholder.jpg",
+      "images": [
+        "assets/images/placeholder.jpg"
+      ],
+      "description": "This is another sample description."
+    },
+    {
+      "id": 4,
+      "title": "Project Example 4",
+      "category": "Mockups",
+      "thumbnail": "assets/images/placeholder.jpg",
+      "images": [
+        "assets/images/placeholder.jpg"
+      ],
+      "description": "This is another sample description."
+    }
+  ]
+}

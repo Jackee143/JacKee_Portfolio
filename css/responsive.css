@@ -1,0 +1,149 @@
+/* =================================================================== */
+/*  Responsive Design
+/* =================================================================== */
+
+/* ------------------- */
+/* Large Desktops (1200px and up) */
+/* ------------------- */
+@media (min-width: 1200px) {
+    /* No major changes needed as this is the default design width */
+}
+
+
+/* ------------------- */
+/* Tablets (1023px and down) */
+/* ------------------- */
+@media (max-width: 1023px) {
+    :root {
+        --section-padding: 4rem 0;
+    }
+    h1 { font-size: 3.5rem; }
+    h2 { font-size: 2.2rem; }
+
+    #portfolio-section {
+        padding: 0 2rem;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        /* Masonry JS will handle this, but we can guide column counts */
+        /* The JS is adaptive, so no specific changes needed here unless we change item width */
+    }
+
+    .window {
+        width: 85vw;
+        height: 70vh;
+    }
+}
+
+
+/* ------------------- */
+/* Mobile (767px and down) */
+/* ------------------- */
+@media (max-width: 767px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.8rem; }
+
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    #profile .profile-image-container {
+        width: 150px;
+        height: 150px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+    .resume-buttons > * {
+        width: 80%;
+        text-align: center;
+    }
+
+    .filter-buttons {
+        gap: 0.5rem;
+    }
+    .filter-btn {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    /* Modals on mobile */
+    .modal-content {
+        width: 95vw;
+        padding: 2rem 1rem;
+    }
+    .slider-nav.prev { left: 0.5rem; }
+    .slider-nav.next { right: 0.5rem; }
+
+    /* Scrap Section on Mobile */
+    #scrap-section {
+        /* The desktop metaphor is difficult on mobile. We'll make windows more like full-screen apps. */
+    }
+    .desktop-icon {
+        width: 80px;
+    }
+    .desktop-icon img {
+        width: 50px;
+        height: 50px;
+    }
+    .desktop-icon span {
+        font-size: 0.7rem;
+    }
+
+    .window {
+        width: 98vw;
+        height: 85vh;
+        top: 2% !important; /* Override JS positioning */
+        left: 1vw !important;
+    }
+
+    .dock {
+        padding: 8px;
+        gap: 8px;
+        border-radius: 15px;
+    }
+    .dock-item {
+        --size: 45px;
+    }
+    .dock-item:hover {
+        --size: 55px;
+        margin-bottom: 10px;
+    }
+}
+
+
+/* ------------------- */
+/* Small Mobile (480px and down) */
+/* ------------------- */
+@media (max-width: 480px) {
+     :root {
+        --section-padding: 3rem 0;
+    }
+    h1 { font-size: 2rem; }
+
+    #portfolio-section {
+        padding: 0 1rem;
+    }
+
+    .contact-card {
+        width: 90vw;
+    }
+}
